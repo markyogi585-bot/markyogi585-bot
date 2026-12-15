@@ -1,0 +1,114 @@
+{
+  "username": "markyogi585-bot",
+  "shortName": "YOGI",
+  "role": "Full stack & mobile developer building fast apps & clean interfaces",
+  "location": "India",
+  "aboutCommits": [
+    {
+      "message": "feat: building Lifeos & next-gen mobile workflows",
+      "date": "today"
+    },
+    {
+      "message": "learn: diving deep into Kotlin, Flutter & automated systems",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched WorkDent & QuickCart Storefront",
+      "date": "last month"
+    },
+    {
+      "message": "init: started shipping code and breaking limits",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Kotlin", "icon": "kotlin" },
+    { "name": "Dart", "icon": "dart" },
+    { "name": "Flutter", "icon": "flutter" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Android", "icon": "android" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "Lifeos",
+      "url": "https://github.com/markyogi585-bot/Lifeos",
+      "description": "Android productivity & personal life operating system app.",
+      "language": "TypeScript",
+      "tags": ["Android", "Mobile", "Productivity"]
+    },
+    {
+      "name": "workdent",
+      "url": "https://github.com/markyogi585-bot/workdent",
+      "description": "Premier dental industry network for professionals to connect and grow.",
+      "language": "TypeScript",
+      "tags": ["Network", "Full Stack", "SaaS"]
+    },
+    {
+      "name": "quickcart-store",
+      "url": "https://github.com/markyogi585-bot/quickcart-store",
+      "description": "Swiss minimalism rethemed Indian e-commerce storefront.",
+      "language": "TypeScript",
+      "tags": ["E-Commerce", "UI/UX", "Storefront"]
+    },
+    {
+      "name": "my-hisab",
+      "url": "https://github.com/markyogi585-bot/my-hisab",
+      "description": "Fintech personal money, ledger & expense tracker with Flutter + Firebase.",
+      "language": "Dart",
+      "tags": ["Flutter", "Firebase", "Fintech"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/markyogi585-bot",
+      "handle": "@markyogi585-bot"
+    },
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/markyogi585",
+      "handle": "@markyogi585"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/markyogi585",
+      "handle": "markyogi585"
+    },
+    {
+      "name": "Email",
+      "icon": "gmail",
+      "url": "mailto:markyogi585@gmail.com",
+      "handle": "markyogi585@gmail.com"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
