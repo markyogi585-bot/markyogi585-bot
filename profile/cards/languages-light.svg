@@ -35,25 +35,25 @@
       <g class="leg" style="animation-delay:0.30s" transform="translate(304, 96)">
         <rect x="0" y="-13" width="16" height="16" rx="4" fill="#9A0B10"/>
         <text x="28" y="0" font-size="15" font-weight="700" class="txt">TypeScript</text>
-        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">30.5%</text>
+        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">31.3%</text>
       </g>
     
       <g class="leg" style="animation-delay:0.50s" transform="translate(304, 144)">
         <rect x="0" y="-13" width="16" height="16" rx="4" fill="#E1141A"/>
         <text x="28" y="0" font-size="15" font-weight="700" class="txt">Kotlin</text>
-        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">19.8%</text>
+        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">19.6%</text>
       </g>
     
       <g class="leg" style="animation-delay:0.70s" transform="translate(304, 192)">
         <rect x="0" y="-13" width="16" height="16" rx="4" fill="#F08A80"/>
         <text x="28" y="0" font-size="15" font-weight="700" class="txt">HTML</text>
-        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">17.9%</text>
+        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">17.7%</text>
       </g>
     
       <g class="leg" style="animation-delay:0.90s" transform="translate(304, 240)">
         <rect x="0" y="-13" width="16" height="16" rx="4" fill="#F7C6BF"/>
         <text x="28" y="0" font-size="15" font-weight="700" class="txt">Java</text>
-        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">12.9%</text>
+        <text x="288" y="0" text-anchor="end" font-size="14" font-weight="400" class="sec">12.8%</text>
       </g>
     
   
